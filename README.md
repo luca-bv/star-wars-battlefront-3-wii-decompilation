@@ -1,3 +1,11 @@
+ima keep it a stack this is basically done im too lazy to fix a couple bugs and wrap everything up.
+
+right now it runs perfectly on windows (mac is less tested), with a complete in game menu for recomp and game settings. 
+
+it allows players to access deleted content and stuff from the development of the game
+
+
+
 # Star Wars Battlefront III (Wii) Recompilation and Decompilation
 
 A reverse-engineering project for **Star Wars: Battlefront III**, the cancelled
